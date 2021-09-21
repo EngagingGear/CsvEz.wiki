@@ -2,6 +2,13 @@
 A common problem in business applications is a desire to save and load data from the application in the form of a CSV file for use in applications like Excel. This library provides a simple mechanism to do this.
 
 ## Basic Usage
+To use you must first install the package:
+```
+Install-Package CsvEz
+```
+
+Below is some code that shows typical usage.
+
 ```
 using System;
 using System.Collections.Generic;
